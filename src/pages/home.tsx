@@ -62,9 +62,10 @@ const HomePage = () => {
               delay: 0.2,
             }}
           >
-            {`Hello! I'm a Front End Engineer and Digital Design and Development Consultant based out of 
-              New York. I travel often and speak English and Japanese, with ability to work JST and PST timezones. 
-              An expert on bringing ideas to life in the digital world - Let's connect!`}
+            {`Hello! My name is Alexa, and I am a creative digital genius. Just kidding; but I am 
+              an active Software Engineer and Digital Consultant with a love for art and visualization. 
+              I have over 6 years of professional experience working for companies such as Amazon, Disney and IBM.
+              I'm an expert on bringing ideas to life in the digital world ー Let's connect!`}
           </motion.div>
         </div>
       </div>

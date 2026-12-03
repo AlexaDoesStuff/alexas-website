@@ -4,8 +4,6 @@ import PulseIcon from '../assets/animations/pulseIcon';
 import HomeIcon from '../assets/images/homeIcon.svg';
 import LinkedIn from '../assets/images/linkedin.svg';
 import MeIcon from '../assets/images/running.svg';
-import WorkIcon from '../assets/images/work.svg'
-
 
 import './components.scss';
 import '../pages/pages.scss';
@@ -22,9 +20,9 @@ const MenuRow = () => {
         <a onClick={() => navigate('/internal-portfolio')}>
           <PulseIcon src={MeIcon} />
         </a>
-        <a onClick={() => navigate('/downloads')}>
+        {/* <a onClick={() => navigate('/')}>
           <PulseIcon src={WorkIcon} />
-        </a>
+        </a> */}
         <a
           href="https://www.linkedin.com/in/alexa-j-2590ba96/"
           target="__blank"

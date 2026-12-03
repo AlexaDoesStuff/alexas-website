@@ -4,9 +4,7 @@ import '../components/components.scss';
 const DownloadPage = () => {
   return (
     <>
-      <div className="download-page">
-        
-      </div>
+      <div className="download-page"></div>
     </>
   );
 };
